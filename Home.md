@@ -16,10 +16,12 @@ Los Virtual Threads son una propuesta revolucionaria en Java para mejorar la efi
 - Los Virtual Threads eliminan este problema al permitir la suspensión sin bloquear el sistema operativo, lo que mejora la escalabilidad.
 
 **Creación y gestión de Virtual Threads**
+
 - Java introduce nuevas API (Thread.ofVirtual()) para crear Virtual Threads de manera sencilla.
 
 - La JVM maneja la ejecución y mapeo entre Virtual Threads y Carrier Threads de forma automática.
 
 **Structured Concurrency**
+
 Structured concurrency es una propuesta de manejo de concurrencia más organizada, donde los Virtual Threads se gestionan como unidades cohesivas, evitando problemas de fragmentación en la ejecución de tareas concurrentes.
 
